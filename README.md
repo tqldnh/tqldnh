@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-My publications are [here](google.com)
+My publications are
 
 Here are some ideas to get you started:
 
